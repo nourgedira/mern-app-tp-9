@@ -8,7 +8,7 @@ export default function ArticleDetail() {
   const navigate = useNavigate();
   const user = useSelector((state) => state.auth.user);
   const [article, setArticle] = useState(null);
-  const [synthese, setSynthese] = useState(null); // { points: [...], tempsLecture: number }
+  const [synthese, setSynthese] = useState(null); // rien affiche encore 
   const [loadingAI, setLoadingAI] = useState(false);
   const [erreurIA, setErreurIA] = useState('');
 
